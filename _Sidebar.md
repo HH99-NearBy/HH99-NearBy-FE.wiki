@@ -1,5 +1,5 @@
 ## Home
-- ### [Home](https://github.com/HH99-NearBy/HH99-NearBy-BE/wiki)
+- ### [Home](https://github.com/HH99-NearBy/HH99-NearBy-FE/wiki)
 
 ## Team
  - ### [코드 컨벤션](https://github.com/HH99-NearBy/HH99-NearBy-FE/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-&-%EA%B9%83%ED%94%8C%EB%A1%9C%EC%9A%B0)
