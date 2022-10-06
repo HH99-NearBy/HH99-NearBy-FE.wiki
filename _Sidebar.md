@@ -2,7 +2,7 @@
 - ### [Home](https://github.com/HH99-NearBy/HH99-NearBy-BE/wiki)
 
 ## Team
- - ### [코드 컨벤션](https://github.com/HH99-NearBy/HH99-NearBy-BE/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+ - ### [코드 컨벤션](https://github.com/HH99-NearBy/HH99-NearBy-FE/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-&-%EA%B9%83%ED%94%8C%EB%A1%9C%EC%9A%B0)
 
 ## Service
 - ### [서비스 아키텍처](https://github.com/HH99-NearBy/HH99-NearBy-BE/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
